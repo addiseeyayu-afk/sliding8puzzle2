@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Sliding Puzzle",
+    "slug": "sliding-puzzle",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#FAFAF9"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.slidingpuzzle"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FAFAF9"
+      },
+      "package": "com.yourname.slidingpuzzle"
+    }
+  }
+}
